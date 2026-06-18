@@ -1,0 +1,12 @@
+CREATE DATABASE IF NOT EXISTS bd_produto;
+
+
+CREATE TABLE tb_produto (
+    id BIGINT AUTO_INCREMENT PRIMARY KEY,
+    nome VARCHAR(100) NOT NULL,
+    descricao VARCHAR(255),
+    preco DOUBLE NOT NULL,
+    quantidade INT NOT NULL,
+    peso DOUBLE,
+    tamanho VARCHAR(50)
+);
